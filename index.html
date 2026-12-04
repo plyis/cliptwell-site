@@ -124,5 +124,44 @@
 </footer>
 
 </div>
+<dialog id="mailpick" aria-labelledby="mp-title" style="border: none; border-radius: 20px; padding: 28px; width: min(360px, 90vw); box-sizing: border-box; font-family: Inter, sans-serif; color: #0E1020; box-shadow: 0 20px 60px rgba(14,16,32,0.35)">
+<h2 id="mp-title" style="margin: 0 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Send us an email</h2>
+<p style="margin: 0 0 20px; font-size: 15px; color: #464A60">Your message is already filled in. Pick where to send it from:</p>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<a id="mp-gmail" target="_blank" rel="noopener" class="mp-btn">Open in Gmail</a>
+<a id="mp-outlook" target="_blank" rel="noopener" class="mp-btn">Open in Outlook</a>
+<a id="mp-default" class="mp-btn">Open my email app</a>
+<button type="button" id="mp-copy" class="mp-btn" style="background: #FFFFFF; color: #1E2BFF; border: 2px solid #1E2BFF">Copy email address</button>
+</div>
+<button type="button" id="mp-close" style="margin-top: 14px; width: 100%; background: none; border: none; color: #5A5E74; font-size: 15px; padding: 10px; cursor: pointer">Cancel</button>
+</dialog>
+<style>.mp-btn{display:block;text-align:center;background:#1E2BFF;color:#FFFFFF!important;text-decoration:none;padding:14px;border-radius:999px;font-weight:600;font-size:16px;font-family:Inter,sans-serif;cursor:pointer;border:2px solid #1E2BFF}.mp-btn:hover{background:#0F17A8;border-color:#0F17A8}#mp-copy:hover{background:#F3F4FF!important}#mailpick::backdrop{background:rgba(14,16,32,0.55)}</style>
+<script>
+(function(){
+var d=document.getElementById('mailpick');
+if(!d||!d.showModal)return;
+var copyBtn=document.getElementById('mp-copy');
+document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){
+a.addEventListener('click',function(e){
+e.preventDefault();
+var href=a.getAttribute('href');
+var u=new URL(href);
+var to=decodeURIComponent(u.pathname);
+var su=u.searchParams.get('subject')||'';
+var body=u.searchParams.get('body')||'';
+var enc=encodeURIComponent;
+document.getElementById('mp-gmail').href='https://mail.google.com/mail/?view=cm&fs=1&to='+enc(to)+'&su='+enc(su)+'&body='+enc(body);
+document.getElementById('mp-outlook').href='https://outlook.live.com/mail/0/deeplink/compose?to='+enc(to)+'&subject='+enc(su)+'&body='+enc(body);
+document.getElementById('mp-default').href=href;
+copyBtn.textContent='Copy email address';
+copyBtn.onclick=function(){try{navigator.clipboard.writeText(to);copyBtn.textContent='Copied: '+to;}catch(err){copyBtn.textContent=to;}};
+d.showModal();
+});
+});
+['mp-gmail','mp-outlook','mp-default'].forEach(function(id){document.getElementById(id).addEventListener('click',function(){setTimeout(function(){d.close();},100);});});
+document.getElementById('mp-close').addEventListener('click',function(){d.close();});
+d.addEventListener('click',function(e){if(e.target===d)d.close();});
+})();
+</script>
 </body>
 </html>
