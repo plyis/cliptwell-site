@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<rect width="100" height="100" rx="22" fill="#1E2BFF"/>
+<g transform="translate(50 50) scale(0.8) translate(-52.5 -50)">
+<path d="M67.8 30.2 A28 28 0 1 0 67.8 69.8" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<path d="M41 39 L57 50 L41 61 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+<rect x="76" y="41" width="9" height="18" rx="4.5" fill="#FFFFFF"/>
+Add favicon</svg>
