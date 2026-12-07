@@ -7,7 +7,7 @@
 <meta name="description" content="Cliptwell turns your podcast episodes into captioned vertical clips for TikTok, Reels and Shorts.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
-<style>body{margin:0}html{scroll-behavior:smooth}a{color:#1E2BFF}a:hover{color:#0F17A8}@media(max-width:640px){video{width:28vw!important;height:50vw!important}h1{font-size:44px!important}h2{font-size:34px!important}}</style>
+<style>body{margin:0}html{scroll-behavior:smooth}a{color:#1E2BFF}a:hover{color:#0F17A8}@media(max-width:640px){.clipbox{width:28vw!important;height:50vw!important}h1{font-size:44px!important}h2{font-size:34px!important}}.clip-play{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center;background:rgba(14,16,32,0.55);transition:background .2s}.clip-play svg{transition:transform .2s}.clip-play:hover{background:rgba(14,16,32,0.35)}.clip-play:hover svg{transform:scale(1.08)}.clip-play:focus-visible{outline:3px solid #FFFFFF;outline-offset:-6px}</style>
 </head>
 <body>
 <div style="background: #FFFFFF; color: #0E1020; font-family: Inter, sans-serif; display: flex; flex-direction: column">
@@ -37,9 +37,9 @@
 </div>
 </div>
 <div style="flex: 1 1 360px; display: flex; gap: 18px; justify-content: center; align-items: flex-end">
-<video src="Cliptwell-sample-2-does-money-make-you-happy.mp4#t=30" controls playsinline preload="metadata" style="width: 150px; height: 266px; border-radius: 22px; background: #0E1020; object-fit: cover; display: block" aria-label="Sample podcast clip 1"></video>
-<video src="Cliptwell-sample-1-not-about-the-money.mp4#t=1" controls playsinline preload="metadata" style="width: 170px; height: 302px; border-radius: 22px; background: #0E1020; object-fit: cover; display: block" aria-label="Sample podcast clip 2"></video>
-<video src="Cliptwell-sample-3-three-teams.mp4#t=12" controls playsinline preload="metadata" style="width: 150px; height: 266px; border-radius: 22px; background: #0E1020; object-fit: cover; display: block" aria-label="Sample podcast clip 3"></video>
+<div class="clipbox" style="position: relative; width: 150px; height: 266px; border-radius: 22px; overflow: hidden; background: #0E1020"><video src="Cliptwell-sample-2-does-money-make-you-happy.mp4#t=30" playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: cover; display: block" aria-label="Sample podcast clip 1"></video><button type="button" class="clip-play" aria-label="Play sample clip 1"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="rgba(255,255,255,0.92)"></circle><path d="M23 18 L38 28 L23 38 Z" fill="#1E2BFF"></path></svg></button></div>
+<div class="clipbox" style="position: relative; width: 170px; height: 302px; border-radius: 22px; overflow: hidden; background: #0E1020"><video src="Cliptwell-sample-1-not-about-the-money.mp4#t=1" playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: cover; display: block" aria-label="Sample podcast clip 2"></video><button type="button" class="clip-play" aria-label="Play sample clip 2"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="rgba(255,255,255,0.92)"></circle><path d="M23 18 L38 28 L23 38 Z" fill="#1E2BFF"></path></svg></button></div>
+<div class="clipbox" style="position: relative; width: 150px; height: 266px; border-radius: 22px; overflow: hidden; background: #0E1020"><video src="Cliptwell-sample-3-three-teams.mp4#t=12" playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: cover; display: block" aria-label="Sample podcast clip 3"></video><button type="button" class="clip-play" aria-label="Play sample clip 3"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="rgba(255,255,255,0.92)"></circle><path d="M23 18 L38 28 L23 38 Z" fill="#1E2BFF"></path></svg></button></div>
 </div>
 </div>
 </section>
@@ -162,6 +162,16 @@ d.showModal();
 document.getElementById('mp-close').addEventListener('click',function(){d.close();});
 d.addEventListener('click',function(e){if(e.target===d)d.close();});
 })();
+</script>
+<script>
+document.querySelectorAll('.clipbox').forEach(function(box){
+var v=box.querySelector('video'),b=box.querySelector('.clip-play');
+b.addEventListener('click',function(){
+document.querySelectorAll('.clipbox video').forEach(function(o){if(o!==v)o.pause();});
+v.controls=true;b.remove();v.play();
+});
+v.addEventListener('play',function(){document.querySelectorAll('.clipbox video').forEach(function(o){if(o!==v)o.pause();});});
+});
 </script>
 </body>
 </html>
