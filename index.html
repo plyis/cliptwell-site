@@ -3,127 +3,439 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cliptwell | Short-form clips for podcasters</title>
-<meta name="description" content="Cliptwell turns your podcast episodes into captioned vertical clips for TikTok, Reels and Shorts.">
+<title>Cliptwell | Short form videos for podcasters</title>
+<meta name="description" content="Cliptwell turns your full podcast episodes into captioned, vertical short form videos for TikTok, Reels and Shorts. Edited by real editors, delivered within 72 hours.">
+<meta property="og:title" content="Cliptwell | Short form videos for podcasters">
+<meta property="og:description" content="Send your episode. Get captioned, vertical short form videos back within 72 hours.">
+<meta property="og:url" content="https://cliptwell.com/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1E2BFF">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
-<style>body{margin:0}html{scroll-behavior:smooth}a{color:#1E2BFF}a:hover{color:#0F17A8}@media(max-width:640px){.clipbox{width:28vw!important;height:50vw!important}h1{font-size:44px!important}h2{font-size:34px!important}}.clip-play{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center;background:rgba(14,16,32,0.55);transition:background .2s}.clip-play svg{transition:transform .2s}.clip-play:hover{background:rgba(14,16,32,0.35)}.clip-play:hover svg{transform:scale(1.08)}.clip-play:focus-visible{outline:3px solid #FFFFFF;outline-offset:-6px}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{--blue:#1E2BFF;--blue-dark:#0F17A8;--ink:#0E1020;--text:#2E3248;--muted:#5A5E74;--line:#E6E8F0;--soft:#F3F4FA;--soft-blue:#F3F4FF}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#FFFFFF;color:var(--ink);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}a:hover{color:var(--blue-dark)}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-0.02em}
+.wrap{max-width:1200px;margin:0 auto}
+section{padding:104px 5%}
+.eyebrow{margin:0;font-size:13px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue)}
+.h2{margin:0;font-size:46px;line-height:1.08;font-weight:700}
+.lead{margin:0;font-size:18px;line-height:1.6;color:var(--muted);max-width:620px}
+.head{display:flex;flex-direction:column;gap:14px;margin-bottom:56px}
+.head.center{align-items:center;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;padding:16px 26px;border-radius:999px;font-weight:600;font-size:16px;transition:transform .15s,background .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-blue{background:var(--blue);color:#FFFFFF}.btn-blue:hover{background:var(--blue-dark);color:#FFFFFF;box-shadow:0 10px 24px rgba(30,43,255,0.28)}
+.btn-white{background:#FFFFFF;color:var(--blue)}.btn-white:hover{color:var(--blue-dark);box-shadow:0 10px 24px rgba(14,16,32,0.25)}
+.btn-ghost{border:2px solid rgba(255,255,255,0.7);color:#FFFFFF;padding:14px 24px}.btn-ghost:hover{border-color:#FFFFFF;color:#FFFFFF;background:rgba(255,255,255,0.08)}
+.btn-outline{border:2px solid var(--blue);color:var(--blue);padding:14px 24px}.btn-outline:hover{background:var(--soft-blue)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,0.86);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+.site-header.scrolled{border-bottom-color:var(--line)}
+.site-header .bar{max-width:1200px;margin:0 auto;padding:16px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand span{font-family:'Space Grotesk',sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.03em}
+.nav{display:flex;align-items:center;gap:30px;font-size:15px;font-weight:500}
+.nav a.link{color:var(--ink);text-decoration:none}.nav a.link:hover{color:var(--blue)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:var(--blue);color:#FFFFFF;padding:88px 5% 96px}
+.hero::before{content:"";position:absolute;width:720px;height:720px;right:-200px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(140,148,255,0.55),rgba(30,43,255,0) 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;width:560px;height:560px;left:-240px;bottom:-320px;border-radius:50%;background:radial-gradient(circle,rgba(14,16,32,0.35),rgba(30,43,255,0) 70%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.hero-copy{flex:1 1 480px;display:flex;flex-direction:column;gap:24px}
+.pill{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.25);font-size:14px;font-weight:600;color:#FFFFFF}
+.pill i{width:8px;height:8px;border-radius:50%;background:#7CFFB2;box-shadow:0 0 0 4px rgba(124,255,178,0.25)}
+.hero h1{margin:0;font-size:66px;line-height:1.0;font-weight:700;letter-spacing:-0.035em}
+.hero h1 em{font-style:normal;color:#CDD1FF}
+.hero p.sub{margin:0;font-size:19px;line-height:1.6;color:#E4E6FF;max-width:540px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;padding-top:6px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin:6px 0 0;padding:0;list-style:none;font-size:15px;color:#E4E6FF}
+.trust li{display:flex;align-items:center;gap:8px}
+.hero-clips{flex:1 1 380px;display:flex;gap:18px;justify-content:center;align-items:center}
+.clipbox{position:relative;width:150px;height:266px;border-radius:24px;overflow:hidden;background:var(--ink);border:4px solid rgba(255,255,255,0.9);box-shadow:0 24px 50px rgba(8,10,40,0.45)}
+.clipbox.big{width:178px;height:316px}
+.clipbox.tilt-l{transform:rotate(-4deg) translateY(18px)}
+.clipbox.tilt-r{transform:rotate(4deg) translateY(18px)}
+.clipbox video{width:100%;height:100%;object-fit:cover;display:block}
+.clip-play{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center;background:rgba(14,16,32,0.45);transition:background .2s}
+.clip-play svg{transition:transform .2s}
+.clip-play:hover{background:rgba(14,16,32,0.25)}.clip-play:hover svg{transform:scale(1.08)}
+.clip-play:focus-visible{outline:3px solid #FFFFFF;outline-offset:-6px}
+.clip-hint{margin:14px 0 0;text-align:center;font-size:14px;color:#CDD1FF;width:100%}
+
+/* Platforms strip */
+.strip{padding:28px 5%;border-bottom:1px solid var(--line)}
+.strip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 40px}
+.strip p{margin:0;font-size:14px;font-weight:600;color:var(--muted)}
+.strip ul{display:flex;flex-wrap:wrap;gap:12px 32px;margin:0;padding:0;list-style:none}
+.strip li{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:700;color:var(--ink)}
+.strip li svg{flex:none}
+
+/* Problem */
+.problem .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.card{background:var(--soft);border-radius:22px;padding:32px;display:flex;flex-direction:column;gap:12px}
+.card h3{margin:0;font-size:22px;font-weight:700}
+.card p{margin:0;font-size:16px;line-height:1.6;color:var(--text)}
+.icon{width:48px;height:48px;border-radius:14px;background:#FFFFFF;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 2px rgba(14,16,32,0.06)}
+
+/* How it works */
+.how{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;counter-reset:step}
+.step{position:relative;background:#FFFFFF;border-radius:22px;padding:36px 32px;display:flex;flex-direction:column;gap:12px;border:1px solid var(--line)}
+.step .num{width:44px;height:44px;border-radius:50%;background:var(--blue);color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:700}
+.step h3{margin:6px 0 0;font-size:22px}
+.step p{margin:0;font-size:16px;line-height:1.6;color:var(--text)}
+
+/* What you get */
+.what{background:var(--ink);color:#FFFFFF}
+.what .eyebrow{color:#8C94FF}
+.what .lead{color:#B9BDD6}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.feature{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px;transition:background .2s,border-color .2s}
+.feature:hover{background:rgba(255,255,255,0.08);border-color:rgba(140,148,255,0.5)}
+.feature h3{margin:0;font-size:20px;display:flex;align-items:center;gap:12px}
+.feature p{margin:0;font-size:15px;line-height:1.6;color:#B9BDD6}
+.feature .dot{width:36px;height:36px;border-radius:10px;background:rgba(140,148,255,0.18);display:flex;align-items:center;justify-content:center;flex:none}
+
+/* Compare */
+.compare-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:22px}
+table.compare{width:100%;min-width:640px;border-collapse:collapse;font-size:16px;table-layout:fixed}
+.compare th:first-child{width:28%}
+.compare th,.compare td{padding:18px 22px;text-align:left;border-bottom:1px solid var(--line)}
+.compare tr:last-child td{border-bottom:0}
+.compare thead th{font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:700;background:var(--soft)}
+.compare thead th.us{background:var(--blue);color:#FFFFFF}
+.compare td.us{background:var(--soft-blue);font-weight:600;color:var(--ink)}
+.compare td{color:var(--text)}
+.compare td:first-child{font-weight:600;color:var(--ink)}
+.yes{color:#0A8F4E;font-weight:700}.no{color:#B4232A;font-weight:700}
+
+/* Pricing */
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px;align-items:stretch}
+.plan{position:relative;border:1px solid #E0E2EC;border-radius:24px;padding:36px 32px;display:flex;flex-direction:column;gap:16px;background:#FFFFFF}
+.plan.featured{border:2px solid var(--blue);background:var(--soft-blue);box-shadow:0 24px 50px rgba(30,43,255,0.14)}
+.badge{position:absolute;top:-14px;left:32px;background:var(--blue);color:#FFFFFF;font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+.plan h3{margin:0;font-size:22px}
+.plan .for{margin:0;font-size:15px;color:var(--muted)}
+.price{margin:4px 0 0;font-family:'Space Grotesk',sans-serif;font-size:46px;font-weight:700;letter-spacing:-0.03em}
+.price span{font-family:Inter,sans-serif;font-size:16px;font-weight:500;letter-spacing:0;color:var(--muted)}
+.per{margin:-8px 0 0;font-size:14px;color:var(--muted)}
+.plan ul{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-size:15px;color:var(--text)}
+.plan li{display:flex;gap:10px;align-items:flex-start}
+.plan li svg{flex:none;margin-top:1px}
+.plan .btn{margin-top:auto}
+.plans-note{margin:28px 0 0;text-align:center;font-size:15px;color:var(--muted)}
+
+/* FAQ */
+.faq{background:var(--soft)}
+.faq .wrap{max-width:860px}
+.faq details{background:#FFFFFF;border:1px solid var(--line);border-radius:18px;padding:0 26px;margin-bottom:14px;transition:border-color .2s}
+.faq details[open]{border-color:#C9CDF7}
+.faq summary{cursor:pointer;list-style:none;padding:22px 0;font-weight:600;font-size:17px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:12px;height:12px;border-right:2.5px solid var(--blue);border-bottom:2.5px solid var(--blue);transform:rotate(45deg) translateY(-4px);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+.faq details p{margin:0 0 22px;font-size:16px;line-height:1.65;color:var(--text)}
+
+/* CTA + footer */
+.cta{position:relative;overflow:hidden;background:var(--blue);color:#FFFFFF;text-align:center}
+.cta::before{content:"";position:absolute;width:640px;height:640px;left:50%;top:-320px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(140,148,255,0.5),rgba(30,43,255,0) 70%);pointer-events:none}
+.cta .wrap{position:relative;max-width:760px;display:flex;flex-direction:column;gap:20px;align-items:center}
+.cta h2{margin:0;font-size:52px;line-height:1.05;font-weight:700}
+.cta p{margin:0;font-size:18px;line-height:1.6;color:#E4E6FF}
+.cta .ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;padding-top:8px}
+footer{padding:56px 5% 40px;background:var(--ink);color:#B9BDD6}
+footer .wrap{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-start}
+footer .brand{color:#FFFFFF}
+footer .tag{margin:12px 0 0;font-size:15px;max-width:300px;line-height:1.55}
+footer nav{display:flex;flex-wrap:wrap;gap:12px 28px;font-size:15px}
+footer nav a{color:#E4E6FF;text-decoration:none}footer nav a:hover{color:#FFFFFF;text-decoration:underline}
+footer .legal{width:100%;margin-top:24px;padding-top:24px;border-top:1px solid rgba(255,255,255,0.1);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:14px}
+footer .legal a{color:#B9BDD6}
+
+/* Reveal on scroll */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn:hover{transform:none}}
+
+@media(max-width:900px){.nav a.link{display:none}}
+@media(max-width:640px){
+section{padding:80px 6%}
+.hero{padding:64px 6% 72px}
+.hero h1{font-size:44px}
+.h2,.cta h2{font-size:34px}
+.clipbox{width:28vw;height:50vw;border-width:3px;border-radius:18px}
+.clipbox.big{width:32vw;height:57vw}
+.hero-clips{gap:10px}
+.clipbox.tilt-l,.clipbox.tilt-r{transform:none}
+.price{font-size:40px}
+}
+</style>
 </head>
 <body>
-<div style="background: #FFFFFF; color: #0E1020; font-family: Inter, sans-serif; display: flex; flex-direction: column">
 
-<header style="padding: 20px 5%; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; border-bottom: 1px solid #E6E8F0">
-<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #0E1020">
-<svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="50" fill="#1E2BFF"></rect><g transform="translate(50 50) scale(0.8) translate(-52.5 -50)"><path d="M67.8 30.2 A28 28 0 1 0 67.8 69.8" fill="none" stroke="#FFFFFF" stroke-width="13"></path><path d="M41 39 L57 50 L41 61 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"></path><rect x="76" y="41" width="9" height="18" rx="4.5" fill="#FFFFFF"></rect></g></svg>
-<span style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: -0.03em">cliptwell</span>
+<header class="site-header" id="siteHeader">
+<div class="bar">
+<a href="#top" class="brand" aria-label="Cliptwell home">
+<svg width="38" height="38" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="50" fill="#1E2BFF"></rect><g transform="translate(50 50) scale(0.8) translate(-52.5 -50)"><path d="M67.8 30.2 A28 28 0 1 0 67.8 69.8" fill="none" stroke="#FFFFFF" stroke-width="13"></path><path d="M41 39 L57 50 L41 61 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"></path><rect x="76" y="41" width="9" height="18" rx="4.5" fill="#FFFFFF"></rect></g></svg>
+<span>cliptwell</span>
 </a>
-<nav style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-size: 15px; font-weight: 500">
-<a href="#how" style="color: #0E1020; text-decoration: none">How it works</a>
-<a href="#what" style="color: #0E1020; text-decoration: none">What you get</a>
-<a href="#pricing" style="color: #0E1020; text-decoration: none">Pricing</a>
-<a href="#contact" style="background: #1E2BFF; color: #FFFFFF; text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 600">Get started</a>
+<nav class="nav" aria-label="Main">
+<a class="link" href="#how">How it works</a>
+<a class="link" href="#what">What you get</a>
+<a class="link" href="#pricing">Pricing</a>
+<a class="link" href="#faq">FAQ</a>
+<a class="btn btn-blue" href="#pricing">Get started</a>
 </nav>
+</div>
 </header>
 
-<section id="top" style="padding: 96px 5% 88px; background: #1E2BFF; color: #FFFFFF">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
-<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #CDD1FF">Short-form editing for podcasters</p>
-<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 64px; line-height: 1.02; font-weight: 700; letter-spacing: -0.03em">Turn every episode into clips that get watched.</h1>
-<p style="margin: 0; font-size: 19px; line-height: 1.55; color: #E4E6FF; max-width: 540px">Send us your episode. We find the best moments and edit them into captioned, vertical clips ready for TikTok, Reels and Shorts.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 8px">
-<a href="#contact" style="background: #FFFFFF; color: #1E2BFF; text-decoration: none; padding: 16px 26px; border-radius: 999px; font-weight: 600; font-size: 16px">Get started</a>
-<a href="#how" style="border: 2px solid #FFFFFF; color: #FFFFFF; text-decoration: none; padding: 14px 24px; border-radius: 999px; font-weight: 600; font-size: 16px">See how it works</a>
-</div>
-</div>
-<div style="flex: 1 1 360px; display: flex; gap: 18px; justify-content: center; align-items: flex-end">
-<div class="clipbox" style="position: relative; width: 150px; height: 266px; border-radius: 22px; overflow: hidden; background: #0E1020"><video src="Cliptwell-sample-2-does-money-make-you-happy.mp4#t=30" playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: cover; display: block" aria-label="Sample podcast clip 1"></video><button type="button" class="clip-play" aria-label="Play sample clip 1"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="rgba(255,255,255,0.92)"></circle><path d="M23 18 L38 28 L23 38 Z" fill="#1E2BFF"></path></svg></button></div>
-<div class="clipbox" style="position: relative; width: 170px; height: 302px; border-radius: 22px; overflow: hidden; background: #0E1020"><video src="Cliptwell-sample-1-not-about-the-money.mp4#t=1" playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: cover; display: block" aria-label="Sample podcast clip 2"></video><button type="button" class="clip-play" aria-label="Play sample clip 2"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="rgba(255,255,255,0.92)"></circle><path d="M23 18 L38 28 L23 38 Z" fill="#1E2BFF"></path></svg></button></div>
-<div class="clipbox" style="position: relative; width: 150px; height: 266px; border-radius: 22px; overflow: hidden; background: #0E1020"><video src="Cliptwell-sample-3-three-teams.mp4#t=12" playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: cover; display: block" aria-label="Sample podcast clip 3"></video><button type="button" class="clip-play" aria-label="Play sample clip 3"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="rgba(255,255,255,0.92)"></circle><path d="M23 18 L38 28 L23 38 Z" fill="#1E2BFF"></path></svg></button></div>
-</div>
-</div>
-</section>
+<main>
 
-<section id="how" style="padding: 96px 5%">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: -0.02em">How it works</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
-<div style="background: #F3F4FA; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #1E2BFF">1</span>
-<h3 style="margin: 0; font-size: 21px">Send your episode</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #464A60">Share a link to your full video or audio episode. No special setup needed.</p>
+<section id="top" class="hero">
+<div class="wrap">
+<div class="hero-copy">
+<span class="pill"><i></i>Short form editing for podcasters</span>
+<h1>Turn every episode into short form videos <em>people actually watch.</em></h1>
+<p class="sub">Send us your full episode. Our editors find the best moments and turn them into captioned, vertical videos for TikTok, Reels and Shorts, so you can keep recording while we handle the editing.</p>
+<div class="ctas">
+<a href="#pricing" class="btn btn-white">See plans</a>
+<a href="#how" class="btn btn-ghost">How it works</a>
 </div>
-<div style="background: #F3F4FA; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #1E2BFF">2</span>
-<h3 style="margin: 0; font-size: 21px">We cut the best moments</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #464A60">Our editors pick the strongest hooks and edit them into vertical clips with captions.</p>
-</div>
-<div style="background: #F3F4FA; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
-<span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #1E2BFF">3</span>
-<h3 style="margin: 0; font-size: 21px">You post and grow</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #464A60">Get your clips back ready to upload. Revisions included.</p>
-</div>
-</div>
-</div>
-</section>
-
-<section id="what" style="padding: 96px 5%; background: #0E1020; color: #FFFFFF">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px">
-<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 16px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: -0.02em">What you get</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #B9BDD6">Everything you need to post consistently, without editing a single frame yourself.</p>
-</div>
-<ul style="flex: 2 1 520px; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px 32px; font-size: 17px">
-<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Vertical 9:16 clips</li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Bold, animated captions</li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Hook-first cuts</li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Ready for TikTok, Reels and Shorts</li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Revisions included</li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Delivered within 72 hours</li>
+<ul class="trust">
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7CFFB2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Edited by real people, not AI</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7CFFB2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Delivered within 72 hours</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7CFFB2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>No contracts</li>
 </ul>
 </div>
-</section>
-
-<section id="pricing" style="padding: 96px 5%">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
-<div style="display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; letter-spacing: -0.02em">Simple monthly plans</h2><p style="margin: 0; font-size: 17px; color: #464A60">Month to month. No contracts. Cancel anytime.</p></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
-<div style="border: 1px solid #E0E2EC; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font-size: 20px">Starter</h3>
-<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700">$399<span style="font-size: 16px; font-weight: 500; color: #5A5E74">/month</span></p>
-<p style="margin: 0; font-size: 16px; color: #464A60">12 clips per month</p>
-<a href="mailto:julian@cliptwell.com?subject=Cliptwell%20Starter%20plan&amp;body=Hi%20Julian%2C%0A%0AI%27d%20like%20to%20start%20the%20Starter%20plan%20%28%24399/month%2C%2012%20clips%29.%0A%0APodcast%20name%3A%0ALink%20to%20my%20show%3A%0AHow%20often%20I%20post%20episodes%3A%0A%0AThanks%21" style="margin-top: 8px; text-align: center; border: 2px solid #1E2BFF; color: #1E2BFF; text-decoration: none; padding: 14px; border-radius: 999px; font-weight: 600">Choose Starter</a>
+<div class="hero-clips-wrap" style="flex:1 1 380px">
+<div class="hero-clips">
+<div class="clipbox tilt-l"><video src="Cliptwell-sample-2-does-money-make-you-happy.mp4#t=30" playsinline preload="metadata" aria-label="Sample short form video 1"></video><button type="button" class="clip-play" aria-label="Play sample video 1"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="rgba(255,255,255,0.94)"></circle><path d="M23 18 L38 28 L23 38 Z" fill="#1E2BFF"></path></svg></button></div>
+<div class="clipbox big"><video src="Cliptwell-sample-1-not-about-the-money.mp4#t=1" playsinline preload="metadata" aria-label="Sample short form video 2"></video><button type="button" class="clip-play" aria-label="Play sample video 2"><svg width="60" height="60" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="rgba(255,255,255,0.94)"></circle><path d="M23 18 L38 28 L23 38 Z" fill="#1E2BFF"></path></svg></button></div>
+<div class="clipbox tilt-r"><video src="Cliptwell-sample-3-three-teams.mp4#t=12" playsinline preload="metadata" aria-label="Sample short form video 3"></video><button type="button" class="clip-play" aria-label="Play sample video 3"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="rgba(255,255,255,0.94)"></circle><path d="M23 18 L38 28 L23 38 Z" fill="#1E2BFF"></path></svg></button></div>
 </div>
-<div style="border: 2px solid #1E2BFF; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px; background: #F3F4FF">
-<h3 style="margin: 0; font-size: 20px">Growth</h3>
-<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700">$699<span style="font-size: 16px; font-weight: 500; color: #5A5E74">/month</span></p>
-<p style="margin: 0; font-size: 16px; color: #464A60">24 clips per month</p>
-<a href="mailto:julian@cliptwell.com?subject=Cliptwell%20Growth%20plan&amp;body=Hi%20Julian%2C%0A%0AI%27d%20like%20to%20start%20the%20Growth%20plan%20%28%24699/month%2C%2024%20clips%29.%0A%0APodcast%20name%3A%0ALink%20to%20my%20show%3A%0AHow%20often%20I%20post%20episodes%3A%0A%0AThanks%21" style="margin-top: 8px; text-align: center; background: #1E2BFF; color: #FFFFFF; text-decoration: none; padding: 14px; border-radius: 999px; font-weight: 600">Choose Growth</a>
-</div>
-<div style="border: 1px solid #E0E2EC; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font-size: 20px">Pro</h3>
-<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700">$1,199<span style="font-size: 16px; font-weight: 500; color: #5A5E74">/month</span></p>
-<p style="margin: 0; font-size: 16px; color: #464A60">48 clips per month</p>
-<a href="mailto:julian@cliptwell.com?subject=Cliptwell%20Pro%20plan&amp;body=Hi%20Julian%2C%0A%0AI%27d%20like%20to%20start%20the%20Pro%20plan%20%28%241%2C199/month%2C%2048%20clips%29.%0A%0APodcast%20name%3A%0ALink%20to%20my%20show%3A%0AHow%20often%20I%20post%20episodes%3A%0A%0AThanks%21" style="margin-top: 8px; text-align: center; border: 2px solid #1E2BFF; color: #1E2BFF; text-decoration: none; padding: 14px; border-radius: 999px; font-weight: 600">Choose Pro</a>
-</div>
+<p class="clip-hint">Tap a video to watch real samples of our work</p>
 </div>
 </div>
 </section>
 
-<section id="contact" style="padding: 96px 5%; background: #1E2BFF; color: #FFFFFF">
-<div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; align-items: center; text-align: center">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 48px; font-weight: 700; letter-spacing: -0.02em">Ready to start posting clips?</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E4E6FF">Pick a plan above or email us about your podcast and we'll get your first episode turned into clips.</p>
-<a href="mailto:julian@cliptwell.com?subject=New%20Cliptwell%20client&amp;body=Hi%20Julian%2C%0A%0AI%27m%20interested%20in%20getting%20clips%20made%20from%20my%20podcast.%0A%0APodcast%20name%3A%0ALink%20to%20my%20show%3A%0AWhich%20plan%20I%27m%20interested%20in%20%28Starter%20/%20Growth%20/%20Pro%29%3A%0A%0AThanks%21" style="margin-top: 8px; background: #FFFFFF; color: #1E2BFF; text-decoration: none; padding: 18px 30px; border-radius: 999px; font-weight: 600; font-size: 17px">Email julian@cliptwell.com</a>
+<div class="strip">
+<div class="wrap">
+<p>Made for every short form platform</p>
+<ul>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V3c.6 2.6 2.6 4.6 5 5"/></svg>TikTok</li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="#1E2BFF"/></svg>Instagram Reels</li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9.5l5 2.5-5 2.5z" fill="#1E2BFF"/></svg>YouTube Shorts</li>
+</ul>
+</div>
+</div>
+
+<section class="problem">
+<div class="wrap">
+<div class="head reveal">
+<p class="eyebrow">The problem</p>
+<h2 class="h2">Your best moments are buried in hour-long episodes.</h2>
+<p class="lead">Most new listeners find shows through short form videos now. But cutting them yourself takes hours you'd rather spend making the show.</p>
+</div>
+<div class="grid">
+<div class="card reveal">
+<div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+<h3>Editing eats your week</h3>
+<p>Finding moments, cutting, reframing and captioning a single episode can take longer than recording it.</p>
+</div>
+<div class="card reveal">
+<div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M7 15l3-4 3 3 4-6"/></svg></div>
+<h3>Posting is inconsistent</h3>
+<p>Short form rewards showing up every week. Busy weeks mean no videos, and growth stalls.</p>
+</div>
+<div class="card reveal">
+<div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg></div>
+<h3>Auto-clippers miss the point</h3>
+<p>AI tools cut on keywords, not on what's actually funny or interesting, so you end up re-editing anyway.</p>
+</div>
+</div>
 </div>
 </section>
 
-<footer style="padding: 32px 5%; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 14px; color: #5A5E74">
+<section id="how" class="how">
+<div class="wrap">
+<div class="head center reveal">
+<p class="eyebrow">How it works</p>
+<h2 class="h2">Three steps. Zero editing on your end.</h2>
+</div>
+<div class="steps">
+<div class="step reveal">
+<span class="num">1</span>
+<h3>Send your episode</h3>
+<p>Share a link to your full episode on Google Drive, Dropbox or similar. Got favorite moments? Add timestamps and we'll use them.</p>
+</div>
+<div class="step reveal">
+<span class="num">2</span>
+<h3>We cut the best moments</h3>
+<p>Our editors pick the strongest hooks and turn them into vertical videos with captions, clean cuts and tight pacing.</p>
+</div>
+<div class="step reveal">
+<span class="num">3</span>
+<h3>You post and grow</h3>
+<p>Get your short form videos back within 72 hours, ready to upload. Each one includes a round of revisions.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="what" class="what">
+<div class="wrap">
+<div class="head reveal">
+<p class="eyebrow">What you get</p>
+<h2 class="h2">Everything you need to post consistently.</h2>
+<p class="lead">Without editing a single frame yourself.</p>
+</div>
+<div class="features">
+<div class="feature reveal"><h3><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/></svg></span>Vertical 9:16 format</h3><p>Reframed so the person talking stays in shot, sized for phones and ready to post.</p></div>
+<div class="feature reveal"><h3><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 12h4M13 12h4M7 15h10"/></svg></span>Bold, animated captions</h3><p>Easy-to-read captions, because most people scroll with the sound off.</p></div>
+<div class="feature reveal"><h3><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>Hook-first cuts</h3><p>Every video opens on its strongest line so viewers stop scrolling in the first seconds.</p></div>
+<div class="feature reveal"><h3><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4l4 8-4 8M14 4l4 8-4 8"/></svg></span>Clean cuts and pacing</h3><p>Dead air and filler removed, so every second earns its place.</p></div>
+<div class="feature reveal"><h3><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span>Revisions included</h3><p>Want something changed? Each video comes with a round of revisions.</p></div>
+<div class="feature reveal"><h3><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>Delivered within 72 hours</h3><p>Send an episode and get your videos back fast, while the episode is still fresh.</p></div>
+</div>
+</div>
+</section>
+
+<section class="compare-sec">
+<div class="wrap">
+<div class="head center reveal">
+<p class="eyebrow">Why Cliptwell</p>
+<h2 class="h2">Real editors, without the hassle.</h2>
+<p class="lead">See how we compare with the other ways podcasters get short form videos made.</p>
+</div>
+<div class="compare-wrap reveal">
+<table class="compare">
+<thead><tr><th scope="col"></th><th scope="col" class="us">Cliptwell</th><th scope="col">AI clipping tools</th><th scope="col">Doing it yourself</th></tr></thead>
+<tbody>
+<tr><td>Who picks the moments</td><td class="us">Real editors</td><td>An algorithm</td><td>You</td></tr>
+<tr><td>Your time per episode</td><td class="us">Send a link</td><td>Review and fix every video</td><td>Hours of editing</td></tr>
+<tr><td>Captions and clean cuts</td><td class="us"><span class="yes">✓</span> Included</td><td>Automatic, often need fixing</td><td>You add them</td></tr>
+<tr><td>Revisions</td><td class="us"><span class="yes">✓</span> Included</td><td><span class="no">✕</span> Do it yourself</td><td><span class="no">✕</span> Do it yourself</td></tr>
+<tr><td>Consistent every week</td><td class="us"><span class="yes">✓</span> Yes</td><td>Only if you make time</td><td>Only if you make time</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section id="pricing" style="background:#FFFFFF;padding-top:0">
+<div class="wrap">
+<div class="head center reveal">
+<p class="eyebrow">Pricing</p>
+<h2 class="h2">Simple monthly plans.</h2>
+<p class="lead">Month to month. No contracts. Cancel anytime.</p>
+</div>
+<div class="plans">
+<div class="plan reveal">
+<h3>Starter</h3>
+<p class="for">For shows getting started on short form.</p>
+<p class="price">$399<span>/month</span></p>
+<p class="per">12 short form videos · about $33 each</p>
+<ul>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>12 videos a month, about 3 per week</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Captions, hooks and clean cuts</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Delivered within 72 hours</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>1 round of revisions per video</li>
+</ul>
+<a class="btn btn-outline" href="mailto:julian@cliptwell.com?subject=Cliptwell%20Starter%20plan&amp;body=Hi%20Julian%2C%0A%0AI%27d%20like%20to%20start%20the%20Starter%20plan%20%28%24399/month%2C%2012%20short%20form%20videos%29.%0A%0APodcast%20name%3A%0ALink%20to%20my%20show%3A%0AHow%20often%20I%20post%20episodes%3A%0A%0AThanks%21">Choose Starter</a>
+</div>
+<div class="plan featured reveal">
+<span class="badge">Most popular</span>
+<h3>Growth</h3>
+<p class="for">For weekly shows ready to post every day.</p>
+<p class="price">$699<span>/month</span></p>
+<p class="per">24 short form videos · about $29 each</p>
+<ul>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>24 videos a month, about 6 per week</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Captions, hooks and clean cuts</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Delivered within 72 hours</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>1 round of revisions per video</li>
+</ul>
+<a class="btn btn-blue" href="mailto:julian@cliptwell.com?subject=Cliptwell%20Growth%20plan&amp;body=Hi%20Julian%2C%0A%0AI%27d%20like%20to%20start%20the%20Growth%20plan%20%28%24699/month%2C%2024%20short%20form%20videos%29.%0A%0APodcast%20name%3A%0ALink%20to%20my%20show%3A%0AHow%20often%20I%20post%20episodes%3A%0A%0AThanks%21">Choose Growth</a>
+</div>
+<div class="plan reveal">
+<h3>Pro</h3>
+<p class="for">For shows that want to be everywhere.</p>
+<p class="price">$1,199<span>/month</span></p>
+<p class="per">48 short form videos · about $25 each</p>
+<ul>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>48 videos a month, more than 1 per day</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Captions, hooks and clean cuts</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Delivered within 72 hours</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>1 round of revisions per video</li>
+</ul>
+<a class="btn btn-outline" href="mailto:julian@cliptwell.com?subject=Cliptwell%20Pro%20plan&amp;body=Hi%20Julian%2C%0A%0AI%27d%20like%20to%20start%20the%20Pro%20plan%20%28%241%2C199/month%2C%2048%20short%20form%20videos%29.%0A%0APodcast%20name%3A%0ALink%20to%20my%20show%3A%0AHow%20often%20I%20post%20episodes%3A%0A%0AThanks%21">Choose Pro</a>
+</div>
+</div>
+<p class="plans-note">Not sure which plan fits? <a href="mailto:julian@cliptwell.com?subject=Which%20Cliptwell%20plan%3F&amp;body=Hi%20Julian%2C%0A%0APodcast%20name%3A%0ALink%20to%20my%20show%3A%0AHow%20often%20I%20post%20episodes%3A%0A%0AThanks%21">Email us about your show</a> and we'll recommend one.</p>
+</div>
+</section>
+
+<section id="faq" class="faq">
+<div class="wrap">
+<div class="head center reveal">
+<p class="eyebrow">FAQ</p>
+<h2 class="h2">Questions, answered.</h2>
+</div>
+<details class="reveal"><summary>What do I need to send you?</summary><p>Just a shared link to your full episode (Google Drive, Dropbox or similar). If there are specific moments you want, send timestamps. Otherwise our editors pick the best ones.</p></details>
+<details class="reveal"><summary>How fast will I get my videos?</summary><p>We deliver the short form videos from an episode within 72 hours of receiving it.</p></details>
+<details class="reveal"><summary>What if I want something changed?</summary><p>Each video includes 1 round of revisions. Just request changes within 7 days of delivery.</p></details>
+<details class="reveal"><summary>Do you post the videos for me?</summary><p>By default we deliver the finished videos to you so you can post them on your own accounts. If you'd like us to handle posting, we can agree on that in writing.</p></details>
+<details class="reveal"><summary>Who owns the videos?</summary><p>You do. Once paid for, the finished short form videos belong to you, and your unreleased episodes stay private.</p></details>
+<details class="reveal"><summary>Can I cancel or change plans?</summary><p>Yes. Plans are month to month with no contracts. Upgrade or downgrade any time, and cancel by emailing us at least 3 days before your next billing date. See the full <a href="/terms.html">Terms</a>.</p></details>
+<details class="reveal"><summary>Do unused videos roll over?</summary><p>No. Each month's videos are used that month, so we recommend sending episodes regularly to get the most out of your plan.</p></details>
+</div>
+</section>
+
+<section id="contact" class="cta">
+<div class="wrap">
+<h2>Ready to start posting short form videos?</h2>
+<p>Pick a plan or email us about your podcast, and we'll get your first episode turned into short form videos.</p>
+<div class="ctas">
+<a href="#pricing" class="btn btn-white">See plans</a>
+<a href="mailto:julian@cliptwell.com?subject=New%20Cliptwell%20client&amp;body=Hi%20Julian%2C%0A%0AI%27m%20interested%20in%20getting%20short%20form%20videos%20made%20from%20my%20podcast.%0A%0APodcast%20name%3A%0ALink%20to%20my%20show%3A%0AWhich%20plan%20I%27m%20interested%20in%20%28Starter%20/%20Growth%20/%20Pro%29%3A%0A%0AThanks%21" class="btn btn-ghost">Email julian@cliptwell.com</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+<div>
+<a href="#top" class="brand" aria-label="Cliptwell home">
+<svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="50" fill="#1E2BFF"></rect><g transform="translate(50 50) scale(0.8) translate(-52.5 -50)"><path d="M67.8 30.2 A28 28 0 1 0 67.8 69.8" fill="none" stroke="#FFFFFF" stroke-width="13"></path><path d="M41 39 L57 50 L41 61 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"></path><rect x="76" y="41" width="9" height="18" rx="4.5" fill="#FFFFFF"></rect></g></svg>
+<span>cliptwell</span>
+</a>
+<p class="tag">Short form videos for podcasters, edited by real people.</p>
+</div>
+<nav aria-label="Footer">
+<a href="#how">How it works</a>
+<a href="#what">What you get</a>
+<a href="#pricing">Pricing</a>
+<a href="#faq">FAQ</a>
+<a href="mailto:julian@cliptwell.com">julian@cliptwell.com</a>
+</nav>
+<div class="legal">
 <span>© 2026 Cliptwell</span>
-<span><a href="/terms.html" style="color: #5A5E74">Terms</a> · cliptwell.com</span>
+<span><a href="/terms.html">Terms</a> · cliptwell.com</span>
+</div>
+</div>
 </footer>
 
-</div>
 <dialog id="mailpick" aria-labelledby="mp-title" style="border: none; border-radius: 20px; padding: 28px; width: min(360px, 90vw); box-sizing: border-box; font-family: Inter, sans-serif; color: #0E1020; box-shadow: 0 20px 60px rgba(14,16,32,0.35)">
 <h2 id="mp-title" style="margin: 0 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Send us an email</h2>
 <p style="margin: 0 0 20px; font-size: 15px; color: #464A60">Your message is already filled in. Pick where to send it from:</p>
@@ -172,6 +484,15 @@ v.controls=true;b.remove();v.play();
 });
 v.addEventListener('play',function(){document.querySelectorAll('.clipbox video').forEach(function(o){if(o!==v)o.pause();});});
 });
+(function(){
+var h=document.getElementById('siteHeader');
+function onScroll(){h.classList.toggle('scrolled',window.scrollY>8);}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+var els=document.querySelectorAll('.reveal');
+if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('in');});return;}
+var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+els.forEach(function(el){io.observe(el);});
+})();
 </script>
 </body>
 </html>
