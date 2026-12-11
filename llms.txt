@@ -1,0 +1,20 @@
+# Cliptwell
+
+> Cliptwell is a done-for-you editing service that turns full podcast episodes into captioned, vertical short form videos for TikTok, Instagram Reels and YouTube Shorts. Videos are edited by people (not auto-clipped by AI), delivered within 72 hours, on month-to-month plans from $399 per month.
+
+Key facts:
+- Service: podcast short form video editing (podcast clips), done for you
+- Who picks the moments: human editors; clients can also send timestamps
+- Each video: vertical 9:16, captions, a hook in the opening seconds, clean cuts and pacing
+- Turnaround: within 72 hours of receiving an episode
+- Revisions: 1 round per video, requested within 7 days of delivery
+- Plans (USD, month to month, no contract): Starter $399/month for 12 videos; Growth $699/month for 24 videos; Pro $1,199/month for 48 videos (about $25 to $33 per video)
+- Unused videos do not roll over; clients own finished videos once paid for
+- How to start: send a shared link (Google Drive, Dropbox or similar) to a full episode
+- Contact: julian@cliptwell.com (founder: Julian Sandoval, based in Star, Idaho, USA; serves podcasters anywhere)
+
+## Pages
+- [Homepage, samples and pricing](https://cliptwell.com/)
+- [How much does podcast clip editing cost in 2026?](https://cliptwell.com/podcast-clip-editing-cost.html)
+- [How to turn a podcast episode into short form videos](https://cliptwell.com/podcast-to-short-form-video-guide.html)
+- [Terms of Service](https://cliptwell.com/terms.html)
