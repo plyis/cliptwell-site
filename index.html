@@ -11,6 +11,51 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#1E2BFF">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="canonical" href="https://cliptwell.com/">
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Organization",
+"@id": "https://cliptwell.com/#org",
+"name": "Cliptwell",
+"url": "https://cliptwell.com/",
+"logo": "https://cliptwell.com/favicon.svg",
+"email": "julian@cliptwell.com",
+"founder": {"@type": "Person", "name": "Julian Sandoval"},
+"address": {"@type": "PostalAddress", "addressLocality": "Star", "addressRegion": "ID", "addressCountry": "US"},
+"description": "Cliptwell is a done-for-you editing service that turns full podcast episodes into captioned, vertical short form videos for TikTok, Instagram Reels and YouTube Shorts. Videos are edited by people, delivered within 72 hours, on month-to-month plans from $399 per month."
+},
+{
+"@type": "Service",
+"@id": "https://cliptwell.com/#service",
+"name": "Podcast short form video editing",
+"serviceType": "Podcast clip editing",
+"provider": {"@id": "https://cliptwell.com/#org"},
+"areaServed": "Worldwide",
+"audience": {"@type": "Audience", "audienceType": "Podcasters"},
+"description": "Send a link to a full podcast episode. Editors pick the strongest moments and deliver vertical 9:16 short form videos with captions, a hook in the opening seconds and clean cuts, within 72 hours. Each video includes 1 round of revisions.",
+"offers": [
+{"@type": "Offer", "name": "Starter", "price": "399", "priceCurrency": "USD", "description": "12 short form videos per month, month to month", "url": "https://cliptwell.com/#pricing"},
+{"@type": "Offer", "name": "Growth", "price": "699", "priceCurrency": "USD", "description": "24 short form videos per month, month to month", "url": "https://cliptwell.com/#pricing"},
+{"@type": "Offer", "name": "Pro", "price": "1199", "priceCurrency": "USD", "description": "48 short form videos per month, month to month", "url": "https://cliptwell.com/#pricing"}
+]
+},
+{
+"@type": "FAQPage",
+"mainEntity": [
+{"@type": "Question", "name": "What do I need to send Cliptwell?", "acceptedAnswer": {"@type": "Answer", "text": "A shared link to your full episode (Google Drive, Dropbox or similar). Add timestamps if you want specific moments; otherwise the editors pick the best ones."}},
+{"@type": "Question", "name": "How fast does Cliptwell deliver?", "acceptedAnswer": {"@type": "Answer", "text": "Short form videos from an episode are delivered within 72 hours of receiving it."}},
+{"@type": "Question", "name": "Are revisions included?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each video includes 1 round of revisions, requested within 7 days of delivery."}},
+{"@type": "Question", "name": "How much does Cliptwell cost?", "acceptedAnswer": {"@type": "Answer", "text": "Starter is $399/month for 12 short form videos, Growth is $699/month for 24, and Pro is $1,199/month for 48. Plans are month to month with no contracts."}},
+{"@type": "Question", "name": "Who owns the videos?", "acceptedAnswer": {"@type": "Answer", "text": "You do. Once paid for, the finished short form videos belong to you."}},
+{"@type": "Question", "name": "Do unused videos roll over?", "acceptedAnswer": {"@type": "Answer", "text": "No. Videos not used in a month do not carry over to the next month."}}
+]
+}
+]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
@@ -161,6 +206,22 @@ footer nav a{color:#E4E6FF;text-decoration:none}footer nav a:hover{color:#FFFFFF
 footer .legal{width:100%;margin-top:24px;padding-top:24px;border-top:1px solid rgba(255,255,255,0.1);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:14px}
 footer .legal a{color:#B9BDD6}
 
+/* At a glance */
+.glance{padding:72px 5% 0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.fact{background:#FFFFFF;padding:24px 22px;display:flex;flex-direction:column;gap:6px}
+.fact b{font-family:'Space Grotesk',sans-serif;font-size:26px;letter-spacing:-0.02em;color:var(--ink)}
+.fact span{font-size:14px;color:var(--muted);line-height:1.45}
+
+/* Who it's for */
+.for-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.for-item{border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.for-item h3{margin:0;font-size:19px}
+.for-item p{margin:0;font-size:15px;line-height:1.6;color:var(--text)}
+.who{padding-bottom:40px}
+.guide-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.guide-links a{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:var(--soft-blue);text-decoration:none;font-weight:600;font-size:15px}
+
 /* Reveal on scroll */
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
@@ -238,6 +299,19 @@ section{padding:80px 6%}
 </div>
 </div>
 
+<section class="glance" aria-labelledby="glance-title">
+<div class="wrap">
+<h2 id="glance-title" class="eyebrow" style="margin-bottom:18px">Cliptwell at a glance</h2>
+<div class="facts reveal">
+<div class="fact"><b>Real editors</b><span>People pick the moments, not an algorithm</span></div>
+<div class="fact"><b>72 hours</b><span>Turnaround from when we receive your episode</span></div>
+<div class="fact"><b>From $25</b><span>Per short form video (about $33 on Starter)</span></div>
+<div class="fact"><b>1 revision</b><span>Included with every video</span></div>
+<div class="fact"><b>No contract</b><span>Month to month, cancel anytime</span></div>
+</div>
+</div>
+</section>
+
 <section class="problem">
 <div class="wrap">
 <div class="head reveal">
@@ -305,6 +379,25 @@ section{padding:80px 6%}
 <div class="feature reveal"><h3><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4l4 8-4 8M14 4l4 8-4 8"/></svg></span>Clean cuts and pacing</h3><p>Dead air and filler removed, so every second earns its place.</p></div>
 <div class="feature reveal"><h3><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span>Revisions included</h3><p>Want something changed? Each video comes with a round of revisions.</p></div>
 <div class="feature reveal"><h3><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8C94FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>Delivered within 72 hours</h3><p>Send an episode and get your videos back fast, while the episode is still fresh.</p></div>
+</div>
+</div>
+</section>
+
+<section class="who" aria-labelledby="who-title">
+<div class="wrap">
+<div class="head reveal">
+<p class="eyebrow">Who it's for</p>
+<h2 id="who-title" class="h2">Built for podcasters who'd rather record than edit.</h2>
+</div>
+<div class="for-grid">
+<div class="for-item reveal"><h3>Video podcasts</h3><p>Shows that record on camera and want their best moments on TikTok, Reels and Shorts every week.</p></div>
+<div class="for-item reveal"><h3>Interview and guest shows</h3><p>Every guest has a few lines worth sharing. We find them so the episode reaches people who haven't heard of you yet.</p></div>
+<div class="for-item reveal"><h3>Comedy and conversation shows</h3><p>Funny moments travel fast on short form. We cut them tight with captions so they land without sound.</p></div>
+<div class="for-item reveal"><h3>Business and expert shows</h3><p>Turn one episode into a week of useful, quotable videos that show what you know.</p></div>
+</div>
+<div class="guide-links reveal">
+<a href="/podcast-clip-editing-cost.html">How much does podcast clip editing cost? →</a>
+<a href="/podcast-to-short-form-video-guide.html">How to turn a podcast into short form videos →</a>
 </div>
 </div>
 </section>
@@ -427,6 +520,8 @@ section{padding:80px 6%}
 <a href="#what">What you get</a>
 <a href="#pricing">Pricing</a>
 <a href="#faq">FAQ</a>
+<a href="/podcast-clip-editing-cost.html">Pricing guide</a>
+<a href="/podcast-to-short-form-video-guide.html">Podcast to short form guide</a>
 <a href="mailto:julian@cliptwell.com">julian@cliptwell.com</a>
 </nav>
 <div class="legal">
