@@ -14,7 +14,12 @@ Key facts:
 - Contact: julian@cliptwell.com (founder: Julian Sandoval, based in Star, Idaho, USA; serves podcasters anywhere)
 
 ## Pages
-- [Homepage, samples and pricing](https://cliptwell.com/)
+- [Homepage and sample videos](https://cliptwell.com/)
+- [How it works](https://cliptwell.com/how-it-works.html)
+- [Why Cliptwell: who it's for and comparison with AI tools and DIY](https://cliptwell.com/why-cliptwell.html)
+- [Pricing](https://cliptwell.com/pricing.html)
+- [FAQ](https://cliptwell.com/faq.html)
+- [Guides](https://cliptwell.com/guides.html)
 - [How much does podcast clip editing cost in 2026?](https://cliptwell.com/podcast-clip-editing-cost.html)
 - [How to turn a podcast episode into short form videos](https://cliptwell.com/podcast-to-short-form-video-guide.html)
 - [Terms of Service](https://cliptwell.com/terms.html)
