@@ -1,6 +1,6 @@
 # Cliptwell
 
-> Cliptwell is a done-for-you editing service that turns full podcast episodes into captioned, vertical short form videos for TikTok, Instagram Reels and YouTube Shorts. Videos are edited by people (not auto-clipped by AI), delivered within 72 hours, on month-to-month plans from $399 per month.
+> Cliptwell is a done-for-you editing service that turns full podcast episodes into captioned, vertical short form videos for TikTok, Instagram Reels and YouTube Shorts. AI helps with transcripts and suggesting moments, and a person picks, edits and checks every video, delivered within 72 hours, on month-to-month plans from $399 per month.
 
 Key facts:
 - Service: podcast short form video editing (podcast clips), done for you
